@@ -10,4 +10,5 @@ Prosthetic Design, Inc. (PDI) was established in 1991 soon after the inception o
 	PDI looks forward to continuing our mission to deliver cost effective and high quality solutions. We are enthusiastic to collaborate with your talented faculty and students as we, together, improve the lower extremity prosthetic industry.
 
 Kindest regards,
+
 Prosthetic Design, Inc. 
